@@ -1,0 +1,55 @@
+Dec  6 21:00:00 labsrv sshd[3471]: Accepted publickey for chimdi from 192.168.56.10 port 50611 ssh2: ED25519 SHA256:xyz
+Dec  6 21:10:00 labsrv sshd[1791]: Accepted publickey for chimdi from 192.168.56.10 port 52937 ssh2: ED25519 SHA256:xyz
+Dec  6 21:20:00 labsrv sshd[9779]: Accepted publickey for chimdi from 192.168.56.10 port 42373 ssh2: ED25519 SHA256:xyz
+Dec  6 21:30:00 labsrv sshd[6991]: Failed password for root from 203.0.113.45 port 43084 ssh2
+Dec  6 21:30:01 labsrv sshd[4517]: Failed password for root from 203.0.113.45 port 56627 ssh2
+Dec  6 21:30:02 labsrv sshd[8104]: Failed password for root from 203.0.113.45 port 42816 ssh2
+Dec  6 21:30:06 labsrv sshd[4943]: Failed password for root from 203.0.113.45 port 42289 ssh2
+Dec  6 21:30:07 labsrv sshd[7955]: Failed password for root from 203.0.113.45 port 58056 ssh2
+Dec  6 21:30:08 labsrv sshd[3028]: Failed password for root from 203.0.113.45 port 58528 ssh2
+Dec  6 21:30:10 labsrv sshd[2013]: Failed password for root from 203.0.113.45 port 59103 ssh2
+Dec  6 21:30:14 labsrv sshd[4622]: Failed password for root from 203.0.113.45 port 41624 ssh2
+Dec  6 21:30:15 labsrv sshd[3181]: Failed password for root from 203.0.113.45 port 58240 ssh2
+Dec  6 21:30:18 labsrv sshd[3363]: Failed password for root from 203.0.113.45 port 53734 ssh2
+Dec  6 21:30:19 labsrv sshd[6054]: Failed password for root from 203.0.113.45 port 58707 ssh2
+Dec  6 21:30:21 labsrv sshd[4078]: Failed password for root from 203.0.113.45 port 43376 ssh2
+Dec  6 21:30:24 labsrv sshd[9974]: Failed password for root from 203.0.113.45 port 43192 ssh2
+Dec  6 21:30:25 labsrv sshd[1976]: Failed password for root from 203.0.113.45 port 58493 ssh2
+Dec  6 21:30:27 labsrv sshd[9711]: Failed password for root from 203.0.113.45 port 56266 ssh2
+Dec  6 21:30:31 labsrv sshd[8628]: Failed password for root from 203.0.113.45 port 50293 ssh2
+Dec  6 21:30:35 labsrv sshd[5911]: Failed password for root from 203.0.113.45 port 51848 ssh2
+Dec  6 21:30:37 labsrv sshd[4999]: Failed password for root from 203.0.113.45 port 45890 ssh2
+Dec  6 21:30:38 labsrv sshd[5919]: Failed password for root from 203.0.113.45 port 58822 ssh2
+Dec  6 21:30:42 labsrv sshd[8353]: Failed password for root from 203.0.113.45 port 51255 ssh2
+Dec  6 21:30:45 labsrv sshd[2199]: Failed password for root from 203.0.113.45 port 59954 ssh2
+Dec  6 21:30:46 labsrv sshd[7850]: Failed password for root from 203.0.113.45 port 56775 ssh2
+Dec  6 21:30:48 labsrv sshd[3490]: Failed password for root from 203.0.113.45 port 51208 ssh2
+Dec  6 21:30:52 labsrv sshd[1642]: Failed password for root from 203.0.113.45 port 53818 ssh2
+Dec  6 21:30:53 labsrv sshd[6140]: Failed password for root from 203.0.113.45 port 58287 ssh2
+Dec  6 21:35:56 labsrv sshd[9137]: Invalid user admin from 198.51.100.23 port 51474
+Dec  6 21:35:56 labsrv sshd[8474]: Failed password for invalid user admin from 198.51.100.23 port 59002 ssh2
+Dec  6 21:35:58 labsrv sshd[5422]: Invalid user test from 198.51.100.23 port 43066
+Dec  6 21:35:58 labsrv sshd[2064]: Failed password for invalid user test from 198.51.100.23 port 55535 ssh2
+Dec  6 21:36:00 labsrv sshd[8301]: Invalid user oracle from 198.51.100.23 port 50145
+Dec  6 21:36:00 labsrv sshd[7320]: Failed password for invalid user oracle from 198.51.100.23 port 49325 ssh2
+Dec  6 21:36:04 labsrv sshd[8564]: Invalid user ubuntu from 198.51.100.23 port 40739
+Dec  6 21:36:04 labsrv sshd[3753]: Failed password for invalid user ubuntu from 198.51.100.23 port 51647 ssh2
+Dec  6 21:36:10 labsrv sshd[9088]: Invalid user postgres from 198.51.100.23 port 43836
+Dec  6 21:36:10 labsrv sshd[4575]: Failed password for invalid user postgres from 198.51.100.23 port 41931 ssh2
+Dec  6 21:36:14 labsrv sshd[5056]: Invalid user git from 198.51.100.23 port 44238
+Dec  6 21:36:14 labsrv sshd[7405]: Failed password for invalid user git from 198.51.100.23 port 53038 ssh2
+Dec  6 21:36:19 labsrv sshd[3725]: Invalid user pi from 198.51.100.23 port 42640
+Dec  6 21:36:19 labsrv sshd[7580]: Failed password for invalid user pi from 198.51.100.23 port 54718 ssh2
+Dec  6 21:36:25 labsrv sshd[3243]: Invalid user guest from 198.51.100.23 port 49104
+Dec  6 21:36:25 labsrv sshd[5561]: Failed password for invalid user guest from 198.51.100.23 port 54107 ssh2
+Dec  6 21:51:30 labsrv sshd[7233]: Failed password for devops from 192.0.2.77 port 51756 ssh2
+Dec  6 21:51:32 labsrv sshd[3472]: Failed password for devops from 192.0.2.77 port 47561 ssh2
+Dec  6 21:51:34 labsrv sshd[3887]: Failed password for devops from 192.0.2.77 port 42719 ssh2
+Dec  6 21:51:36 labsrv sshd[4800]: Failed password for devops from 192.0.2.77 port 44957 ssh2
+Dec  6 21:51:38 labsrv sshd[1197]: Failed password for devops from 192.0.2.77 port 47645 ssh2
+Dec  6 21:51:40 labsrv sshd[3987]: Failed password for devops from 192.0.2.77 port 55891 ssh2
+Dec  6 21:51:42 labsrv sshd[5619]: Failed password for devops from 192.0.2.77 port 48609 ssh2
+Dec  6 21:51:44 labsrv sshd[3386]: Failed password for devops from 192.0.2.77 port 40134 ssh2
+Dec  6 21:51:46 labsrv sshd[7864]: Accepted password for devops from 192.0.2.77 port 51234 ssh2
+Dec  6 21:52:46 labsrv sshd[9758]: Failed password for chimdi from 192.168.56.10 port 50001 ssh2
+Dec  6 21:52:51 labsrv sshd[7049]: Accepted password for chimdi from 192.168.56.10 port 50002 ssh2
